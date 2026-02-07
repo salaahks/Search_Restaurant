@@ -1,16 +1,27 @@
-# React + Vite
+# 🍽️ Restaurant Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application web développée avec **React + Vite** permettant de rechercher des restaurants à partir d’un lieu donné, en utilisant l’API **Geoapify** pour la géolocalisation et les données de lieux.
 
-Currently, two official plugins are available:
+🌍 Application en ligne :  
+👉 https://search-restaurant.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Fonctionnalités
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔍 Recherche de restaurants par ville ou localisation
+- 📍 Géolocalisation via l’API Geoapify
+- 🗺️ Affichage des résultats basés sur la position
+- ⚡ Interface rapide et moderne (Vite)
+- ☁️ Déploiement continu avec Vercel
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies utilisées
+
+- **Frontend** : React, Vite, TypeScript 
+- **API** : Geoapify Places API
+- **Déploiement** : Vercel
+- **Gestion du code** : Git & GitHub
+
+---
